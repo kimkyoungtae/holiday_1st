@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-signal-orange: #ff682c;
+    --color-sienna-bronze: #816729;
+    --color-carbon: #202020;
+    --color-graphite: #4d4d4d;
+    --color-slate: #828282;
+    --color-fog: #f5f5f5;
+    --color-mist: #efefef;
+    --color-chalk: #e8e8e8;
+    --color-paper: #ffffff;
+  }
+
+  body {
+    @apply bg-mist text-carbon font-sans antialiased selection:bg-signalOrange selection:text-white min-h-screen;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight text-carbon;
+  }
+}
+
+@layer components {
+  /* Common component classes */
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-[20px] py-[10px] rounded-buttons bg-carbon text-white font-medium text-[15px] hover:bg-black transition-colors shadow-ambient active:scale-[0.98];
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-[20px] py-[10px] rounded-buttons border border-carbon text-carbon font-medium text-[15px] hover:bg-black/5 transition-colors active:scale-[0.98];
+  }
+  .card-surface {
+    @apply bg-paper rounded-cards shadow-ambient p-8;
+  }
+  .nav-capsule {
+    @apply rounded-navpill bg-paper border border-slate/30 px-3 py-2 flex items-center gap-2 shadow-ambient;
+  }
+}
